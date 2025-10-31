@@ -1,0 +1,14 @@
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\bin\Debug\net8.0\RandomValuesGenerator.exe
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\bin\Debug\net8.0\RandomValuesGenerator.deps.json
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\bin\Debug\net8.0\RandomValuesGenerator.runtimeconfig.json
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\bin\Debug\net8.0\RandomValuesGenerator.dll
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\bin\Debug\net8.0\RandomValuesGenerator.pdb
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\obj\Debug\net8.0\RandomValuesGenerator.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\obj\Debug\net8.0\RandomValuesGenerator.AssemblyInfoInputs.cache
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\obj\Debug\net8.0\RandomValuesGenerator.AssemblyInfo.cs
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\obj\Debug\net8.0\RandomValuesGenerator.csproj.CoreCompileInputs.cache
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\obj\Debug\net8.0\RandomValuesGenerator.dll
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\obj\Debug\net8.0\refint\RandomValuesGenerator.dll
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\obj\Debug\net8.0\RandomValuesGenerator.pdb
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\obj\Debug\net8.0\RandomValuesGenerator.genruntimeconfig.cache
+D:\projects\.NET\HelloDotNetSolution\RandomValuesGenerator\obj\Debug\net8.0\ref\RandomValuesGenerator.dll
